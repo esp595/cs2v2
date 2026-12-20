@@ -1107,7 +1107,7 @@ void loop() {
 
         case SCREEN_VICTORY:
         case SCREEN_DEFEAT:
-            if(btnA  btnB  btnP) { current = SCREEN_MAPS; drawMaps(); }
+            if(btnA || btnB || btnP) { current = SCREEN_MAPS; drawMaps(); }
             break;
     }
     delay(5);
